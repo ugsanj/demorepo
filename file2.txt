@@ -1,2 +1,1 @@
-this is file 2
-revised
+this is file2 text
